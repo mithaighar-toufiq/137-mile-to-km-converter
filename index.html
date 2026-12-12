@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#137 Mile to KM Converter - Beginner</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true"><rect x="4" y="8" width="46" height="30" rx="5" fill="#fff"/><text x="27" y="29" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">mi/km</text><rect x="24" y="38" width="6" height="12" fill="#f2c94c"/></svg>
+<div><h1>#137 Mile to KM Converter</h1><p>Beginner &middot; Distance, speed and pace</p></div></header>
+<main>
+<section class="card"><h2>Distance (type in any box)</h2><p class="err" id="err" role="alert"></p>
+<div class="grid">
+<label>Miles<input id="miles" type="number" step="any" min="0" value="1"></label>
+<label>Kilometers<input id="km" type="number" step="any" min="0"></label>
+<label>Meters<input id="meters" type="number" step="any" min="0"></label>
+<label>Yards<input id="yards" type="number" step="any" min="0"></label>
+<label>Feet<input id="feet" type="number" step="any" min="0"></label>
+</div><p class="big" id="summary"></p>
+<div class="row"><button id="save">Save to history</button><button class="alt" id="swap">Swap miles / km values</button><button class="alt" id="clear">Clear</button></div></section>
+
+<section class="card"><h2>Speed and pace</h2><div class="grid">
+<label>Speed (mph)<input id="mph" type="number" step="any" min="0" value="60"></label>
+<label>Speed (km/h)<input id="kmh" type="number" step="any" min="0"></label>
+<label>Pace (min / mile)<input id="paceMi" type="number" step="any" min="0"></label>
+<label>Pace (min / km)<input id="paceKm" type="number" step="any" min="0"></label>
+</div><p id="speedOut"></p></section>
+
+<section class="card"><h2>Quick reference</h2><table><thead><tr><th>Miles</th><th>Kilometers</th><th>Meters</th><th>Feet</th></tr></thead><tbody id="ref"></tbody></table></section>
+
+<section class="card"><h2>History</h2><ul id="history"></ul><button class="alt" id="clearHist">Clear history</button></section>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
